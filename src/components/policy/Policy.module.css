@@ -1,0 +1,14 @@
+.policy {
+  display: flex;
+  gap: 20px;
+}
+
+.policy__text {
+	font-family: 'Roboto';
+	font-size: 18px;
+	font-weight: 400;
+}
+
+.policy__link {
+  margin-left: 10px;
+}
